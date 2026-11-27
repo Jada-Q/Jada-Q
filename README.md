@@ -32,4 +32,8 @@ Quiet, data-driven canvases. Real data, no urgency.
 
 ---
 
+**Writing** — [note](https://note.com/qiuyu) · [Zenn](https://zenn.dev/jadaq) · [X](https://x.com/JadaQ2026)
+
+On note, in Japanese: how Japanese cities were first drafted — who decided what, and how little the lines have moved since. Working through Kyushu now.
+
 Tokyo
